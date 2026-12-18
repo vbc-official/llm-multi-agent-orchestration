@@ -1,0 +1,17 @@
+{
+  "name": "llm-multi-agent-orchestration",
+  "displayName": "Multi-Agent Orchestration Patterns (Fan-Out, Supervisor, Pipeline) (Mô hình điều phối Multi-Agent: Fan-Out, Supervisor và Pipeline)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/llm-multi-agent-orchestration",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Multi-Agent Orchestration Patterns (Fan-Out, Supervisor, Pipeline) | Mô hình điều phối Multi-Agent: Fan-Out, Supervisor và Pipeline - Lựa chọn và triển khai kiến trúc multi-agent",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply llm-multi-agent-orchestration (Mô hình điều phối Multi-Agent: Fan-Out, Supervisor và Pipeline) to my current task",
+    "Validate inputs and checklist for llm-multi-agent-orchestration"
+  ]
+}
